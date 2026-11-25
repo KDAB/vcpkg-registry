@@ -6,7 +6,7 @@
     },
     "kdgpu": {
       "baseline": "0.10.1",
-      "port-version": 0
+      "port-version": 1
     },
     "kdutils": {
       "baseline": "0.1.13",

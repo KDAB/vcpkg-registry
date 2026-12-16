@@ -1,12 +1,12 @@
 {
   "name": "kdutils",
-  "version": "0.1.13",
-  "port-version": 1,
+  "version": "0.1.15",
   "description": "KD Utilities Library - Core utilities and helper functions",
   "homepage": "https://github.com/KDAB/kdutils",
   "license": "MIT",
   "supports": "!uwp & (windows | linux | android | osx) & (arm | x86 | x64)",
   "dependencies": [
+    "glm",
     {
       "name": "kdbindings",
       "version>=": "1.1.0"

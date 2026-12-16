@@ -5,3 +5,9 @@ find_package(KDFoundation REQUIRED)
 find_package(KDGui REQUIRED)
 
 target_link_libraries(main PRIVATE KDUtils::KDUtils KDUtils::KDFoundation KDUtils::KDGui)
+
+With the mqtt feature enabled:
+
+find_package(KDMqtt REQUIRED)
+
+target_link_libraries(main PRIVATE KDUtils::KDMqtt)
